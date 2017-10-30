@@ -1,4 +1,4 @@
-To set up your joystick run the following command
+To set up your joystick run the following command and follow along with the onscreen instructions. 
 
 ```
 roslaunch l2bot_examples joy_setup.launch
